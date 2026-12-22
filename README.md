@@ -6,5 +6,5 @@ Real underwater acoustic environments were recorded with two 8-element linear ar
 The obtained audio has a total duration of 83 minutes, with 8 channels in each of the north and south arrays. Here we present some data in DanShipSamples. The file format is `{id}_pos_{pos_idx}_ch{ch_idx}.wav`, where `id` represents the sequence number, `pos_idx` indicates the array position, and `ch_idx` represents the channel number. In addition, files with the `noise` suffix in their filenames are high-noise samples.
 
 **Due to file size limitations, the download link for the full version of the data is:
-Link: https://pan.quark.cn/s/7da743663725?pwd=Gts4
-Extraction Code: Gts4**
+Link: https://pan.quark.cn/s/4716c15dd46e?pwd=DbxB
+Extraction Code: DbxB**
